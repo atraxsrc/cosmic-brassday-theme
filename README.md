@@ -4,12 +4,12 @@
 
 ![Brass Day palette](assets/palette.png)
 
-Pop!_OS 24.04 on COSMIC in parchment, coffee and sand: desktop, terminal,
+Pop!_OS 26.04 on COSMIC in parchment, coffee and sand: desktop, terminal,
 shell, Firefox, Brave, cursor, wallpapers. A warm light rice with no cold
 colour; brick is kept for what is wrong. The light half of a pair;
 the dark half is [cosmic-brass-theme](https://github.com/atraxsrc/cosmic-brass-theme).
 
-![Pop!_OS](https://img.shields.io/badge/Pop!_OS-24.04_LTS-77603b?style=for-the-badge&logo=popos&logoColor=white)
+![Pop!_OS](https://img.shields.io/badge/Pop!_OS-26.04_LTS-77603b?style=for-the-badge&logo=popos&logoColor=white)
 ![COSMIC](https://img.shields.io/badge/COSMIC-1.0.0-7c602c?style=for-the-badge)
 ![Brass Day](https://img.shields.io/badge/Theme-BrassDay-f4ecd6?style=for-the-badge&labelColor=77603b)
 ![Firefox](https://img.shields.io/badge/Firefox-BrassDay-77603b?style=for-the-badge&logo=firefox-browser&logoColor=white)
@@ -856,7 +856,7 @@ puts the Pop cursor back.
 
 | Tool | What it does |
 |------|-------------|
-| [Pop!_OS 24.04](https://pop.system76.com/) | Base OS by System76 |
+| [Pop!_OS 26.04](https://pop.system76.com/) | Base OS by System76 |
 | [COSMIC DE](https://system76.com/cosmic) | Desktop environment |
 | [oh-my-zsh](https://ohmyz.sh/) | zsh framework + plugins |
 | [lsd](https://github.com/lsd-rs/lsd) | `ls` with icons and colours |
